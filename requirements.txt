@@ -1,0 +1,10 @@
+# Runtime dependency for Ghost Data Still Exists.
+# The solver otherwise uses the Python standard library.
+# PyMuPDF reads PDF text and is imported as `fitz`; install PyPI `pymupdf`,
+# not the unrelated package named `fitz`.
+pymupdf>=1.24.14,<2
+
+# Optional local system utilities (not pip packages):
+#   pdftotext (Poppler) reads PDFs when PyMuPDF is unavailable.
+#   tesseract optionally reads images without reviewed transcription.
+# If both PyMuPDF and pdftotext are missing, PDFs may be skipped with a warning.

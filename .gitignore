@@ -1,0 +1,25 @@
+# Competition files and private development material
+/dataset/
+/code/visual_evidence.md
+/output.csv
+/sample_predictions.csv
+/log.txt
+/agent-trace/
+*.zip
+*.jsonl
+.env
+.env.*
+!.env.example
+# Local Python and editor files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Generated diagnostic reports
+/code/evaluation/generated_sample_metrics.md
+/code/evaluation/diagnostic_report.md

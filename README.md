@@ -1,5 +1,7 @@
 # Ghost Data Audit
 
+![Project illustration](docs/media/banner.svg)
+
 **Deletion completed is not deletion verified.**
 
 Python · Evidence adjudication · Identity resolution · Compliance-oriented audit
